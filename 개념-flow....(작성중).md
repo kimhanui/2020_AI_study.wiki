@@ -3,7 +3,7 @@
 - 선형 회기: 값 예측 ex)주식 예측, 배추값 예측..
 - 선형 분류: 개와 고양이 분류 (판단의 문제)
 
-### 개념 flow
+## 개념 flow
 선형 회기(linear regression) vs 다중 선형 회기(multivariable linear regression) vs 선형 분류(linear classification) vs 다양한 선형 분류(multiclass linear classification)
 
 ```js
